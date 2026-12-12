@@ -1,0 +1,48 @@
+{
+  "formatVersion": 2,
+  "id": "guidance-course",
+  "revision": 1,
+  "title": "Guided exercise",
+  "chapters": [
+    {
+      "id": "basics",
+      "title": "Basics",
+      "blocks": [
+        {
+          "id": "even-sum",
+          "title": "Add the even numbers",
+          "kind": "exercise",
+          "language": "rust",
+          "runtime": "rust-playground",
+          "source": "starter.rs",
+          "exerciseRevision": 1,
+          "checkRevision": 1,
+          "runtimeOptions": {
+            "edition": "2024",
+            "harnessFile": "harness.rs",
+            "expectedTests": ["checks::zero", "checks::six"]
+          },
+          "guidance": {
+            "revision": 1,
+            "hints": [
+              {
+                "id": "identify-input",
+                "title": "Identify the input",
+                "file": "identify-input.md"
+              },
+              {
+                "id": "try-edge",
+                "title": "Try an edge case",
+                "file": "try-edge.md"
+              }
+            ],
+            "solution": {
+              "source": "solution.rs",
+              "explanation": "solution.md"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

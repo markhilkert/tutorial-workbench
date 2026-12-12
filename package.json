@@ -1,0 +1,77 @@
+{
+  "name": "tutorial-workbench",
+  "version": "0.11.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "tutorial": "./dist/bin/tutorial.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./authoring": {
+      "types": "./dist/types/authoring/index.d.ts",
+      "import": "./dist/authoring/index.js",
+      "default": "./dist/authoring/index.js"
+    },
+    "./modules/rust": {
+      "types": "./dist/types/modules/rust/authoring.d.ts",
+      "import": "./dist/modules/rust/authoring.js",
+      "default": "./dist/modules/rust/authoring.js"
+    },
+    "./modules/rust/browser": {
+      "types": "./dist/types/modules/rust/browser.d.ts",
+      "import": "./dist/modules/rust/browser.js",
+      "default": "./dist/modules/rust/browser.js"
+    },
+    "./modules/pagecraft": {
+      "types": "./dist/types/modules/pagecraft/authoring.d.ts",
+      "import": "./dist/modules/pagecraft/authoring.js",
+      "default": "./dist/modules/pagecraft/authoring.js"
+    },
+    "./modules/pagecraft/browser": {
+      "types": "./dist/types/modules/pagecraft/browser.d.ts",
+      "import": "./dist/modules/pagecraft/browser.js",
+      "default": "./dist/modules/pagecraft/browser.js"
+    }
+  },
+  "files": [
+    "dist/",
+    "README.md",
+    "CHANGELOG.md",
+    "docs/",
+    "examples/interactive-course/",
+    "examples/first-course/"
+  ],
+  "engines": {
+    "node": "26.5.0",
+    "npm": "11.17.0"
+  },
+  "scripts": {
+    "prepack": "node script/package-build.mjs",
+    "package:build": "node script/package-build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test:unit": "node --test tests/*.test.mjs",
+    "test:browser": "node script/browser-test-queue.mjs -- playwright test",
+    "format:check": "prettier --check .",
+    "test": "./script/test_fast",
+    "test:full": "./script/test"
+  },
+  "dependencies": {
+    "@codemirror/commands": "6.11.1",
+    "@codemirror/state": "6.7.6",
+    "@codemirror/view": "6.43.15",
+    "esbuild": "0.28.2",
+    "markdown-it": "15.0.3"
+  },
+  "devDependencies": {
+    "playwright": "1.65.0",
+    "prettier": "3.9.10",
+    "typescript": "6.0.2"
+  },
+  "license": "Apache-2.0",
+  "description": "Build interactive tutorials for the browser and export them as portable HTML."
+}

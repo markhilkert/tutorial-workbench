@@ -1,0 +1,1 @@
+This course combines explanation, runnable Rust, a tested exercise, SQL, and a downloadable project file. In the Pagecraft lab, run a query and inspect the actual database page bytes; pages can remain available when a query matches no rows. The blocks use independent IDs so links and saved progress can remain stable as titles change.

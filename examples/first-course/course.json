@@ -1,0 +1,53 @@
+{
+  "formatVersion": 3,
+  "id": "first-course",
+  "revision": 1,
+  "title": "A Name for Each Number",
+  "chapters": [
+    {
+      "id": "first-question",
+      "title": "Find a name",
+      "blocks": [
+        {
+          "id": "welcome",
+          "kind": "prose",
+          "file": "welcome.md"
+        },
+        {
+          "id": "guess-name",
+          "kind": "prediction",
+          "title": "Make a prediction",
+          "prompt": "predict-name.md",
+          "activity": "find-name"
+        },
+        {
+          "id": "find-name",
+          "title": "Look up number 7",
+          "kind": "lab",
+          "language": "sql",
+          "runtime": "pagecraft-sql",
+          "source": "find-name.sql",
+          "runtimeOptions": {
+            "sessionId": "name-lookup",
+            "lifetime": "course",
+            "seed": [
+              {
+                "id": 3,
+                "name": "Maple"
+              },
+              {
+                "id": 7,
+                "name": "Harbor"
+              }
+            ]
+          }
+        },
+        {
+          "id": "compare",
+          "kind": "prose",
+          "file": "compare.md"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rust Playground Example — Tutorial Workbench</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font:
+          16px/1.5 system-ui,
+          sans-serif;
+      }
+
+      body {
+        margin: 0 auto;
+        max-width: 54rem;
+        padding: 2rem 1rem;
+      }
+
+      section {
+        border-top: 1px solid #8888;
+        margin-top: 2rem;
+        padding-top: 1rem;
+      }
+
+      textarea {
+        box-sizing: border-box;
+        min-height: 9rem;
+        width: 100%;
+      }
+
+      button {
+        margin: 0.25rem 0.5rem 0.25rem 0;
+        padding: 0.45rem 0.8rem;
+      }
+
+      #setup-error {
+        color: #b42318;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Rust Playground workbench example</h1>
+        <p>
+          Run, Check, and Format send source to the public Rust Playground. A
+          network connection is required.
+        </p>
+        <p>
+          Drafts are saved in this browser when browser storage is available.
+          They are not sent to a progress service.
+        </p>
+      </header>
+
+      <section aria-labelledby="run-heading">
+        <h2 id="run-heading">Run a Rust program</h2>
+        <p>
+          Language: Rust. Run executes this program in the public Rust
+          Playground over the network. Change the text in <code>println!</code>,
+          then press Run example.
+        </p>
+        <div id="example"></div>
+      </section>
+
+      <section aria-labelledby="exercise-heading">
+        <h2 id="exercise-heading">Sum inclusive even numbers</h2>
+        <p>
+          Language: Rust. Check runs in the public Rust Playground over the
+          network and sends the edited function with the author-supplied test
+          harness.
+        </p>
+        <p>
+          Edit <code>sum_even</code> so it adds every even number from zero
+          through the limit, including the limit when it is even. Check runs the
+          five cases 0, 1, 6, 7, and 1000.
+        </p>
+        <div id="even-sum"></div>
+      </section>
+
+      <p id="setup-error" role="alert" hidden></p>
+    </main>
+    <script src="author-example.js"></script>
+  </body>
+</html>

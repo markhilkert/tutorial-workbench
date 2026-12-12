@@ -1,0 +1,69 @@
+{
+  "formatVersion": 1,
+  "id": "hosted-mixed",
+  "revision": 1,
+  "title": "Hosted mixed course",
+  "chapters": [
+    {
+      "id": "basics",
+      "title": "Basics",
+      "blocks": [
+        { "id": "intro", "kind": "prose", "file": "intro.md" },
+        {
+          "id": "even-sum",
+          "title": "Sum the even values",
+          "kind": "exercise",
+          "language": "rust",
+          "runtime": "rust-playground",
+          "source": "even-sum.rs",
+          "exerciseRevision": 1,
+          "checkRevision": 1,
+          "runtimeOptions": {
+            "edition": "2024",
+            "harnessFile": "even-sum-tests.rs",
+            "expectedTests": [
+              "checks::zero",
+              "checks::one",
+              "checks::six",
+              "checks::seven",
+              "checks::thousand"
+            ]
+          }
+        },
+        {
+          "id": "lab-one",
+          "title": "Insert and query users",
+          "kind": "lab",
+          "language": "sql",
+          "runtime": "pagecraft-sql",
+          "source": "lab-one.sql",
+          "runtimeOptions": {
+            "sessionId": "lab",
+            "lifetime": "course",
+            "seed": [{ "id": 7, "name": "Ada" }]
+          }
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "blocks": [
+        { "id": "next", "kind": "prose", "file": "next.md" },
+        {
+          "id": "lab-two",
+          "title": "Continue the SQL lab",
+          "kind": "lab",
+          "language": "sql",
+          "runtime": "pagecraft-sql",
+          "source": "lab-two.sql",
+          "runtimeOptions": {
+            "sessionId": "lab",
+            "lifetime": "course",
+            "seed": [{ "id": 7, "name": "Ada" }]
+          }
+        }
+      ]
+    }
+  ]
+}

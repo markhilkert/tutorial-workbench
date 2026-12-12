@@ -1,0 +1,87 @@
+{
+  "formatVersion": 3,
+  "id": "interactive-course",
+  "revision": 1,
+  "title": "An interactive course",
+  "chapters": [
+    {
+      "id": "basics",
+      "title": "Basics",
+      "blocks": [
+        {
+          "id": "welcome",
+          "kind": "prose",
+          "file": "welcome.md"
+        },
+        {
+          "id": "hello-rust",
+          "title": "Run a Rust example",
+          "kind": "example",
+          "language": "rust",
+          "runtime": "rust-playground",
+          "source": "hello-rust.rs",
+          "runtimeOptions": {
+            "edition": "2024"
+          }
+        },
+        {
+          "id": "greet",
+          "title": "Write a greeting",
+          "kind": "exercise",
+          "language": "rust",
+          "runtime": "rust-playground",
+          "source": "greet.rs",
+          "exerciseRevision": 1,
+          "checkRevision": 1,
+          "runtimeOptions": {
+            "edition": "2024",
+            "run": false,
+            "harnessFile": "greet-tests.rs",
+            "expectedTests": [
+              "checks::greets"
+            ]
+          },
+          "guidance": {
+            "revision": 1,
+            "hints": [
+              {
+                "id": "return-the-word",
+                "title": "Return the expected word",
+                "file": "greet-hint.md"
+              }
+            ],
+            "solution": {
+              "source": "solution.rs",
+              "explanation": "solution.md"
+            }
+          }
+        },
+        {
+          "id": "people-sql",
+          "title": "Query a person",
+          "kind": "lab",
+          "language": "sql",
+          "runtime": "pagecraft-sql",
+          "source": "people.sql",
+          "runtimeOptions": {
+            "sessionId": "people",
+            "lifetime": "course",
+            "seed": [
+              {
+                "id": 1,
+                "name": "Ada"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sample-file",
+          "kind": "checkpoint",
+          "title": "Download the sample file",
+          "instructions": "sample-file.md",
+          "file": "sample-file.bin"
+        }
+      ]
+    }
+  ]
+}

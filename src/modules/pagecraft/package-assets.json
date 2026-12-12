@@ -1,0 +1,12 @@
+{
+  "assets": [
+    {
+      "source": "src/modules/pagecraft/pagecraft.wasm",
+      "destination": "modules/pagecraft/pagecraft.wasm"
+    },
+    {
+      "source": "vendor/pagecraft/LICENSE",
+      "destination": "modules/pagecraft/pagecraft-LICENSE.txt"
+    }
+  ]
+}

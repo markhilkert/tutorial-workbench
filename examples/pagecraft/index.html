@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pagecraft SQL lab — Tutorial Workbench</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font:
+          16px/1.5 system-ui,
+          sans-serif;
+      }
+
+      body {
+        margin: 0 auto;
+        max-width: 58rem;
+        padding: 2rem 1rem;
+      }
+
+      section.query-block {
+        border-top: 1px solid #8888;
+        margin-top: 2rem;
+        padding-top: 1rem;
+      }
+
+      textarea {
+        box-sizing: border-box;
+        min-height: 8rem;
+        width: 100%;
+      }
+
+      button {
+        margin: 0.25rem 0.5rem 0.25rem 0;
+        padding: 0.45rem 0.8rem;
+      }
+
+      table {
+        border-collapse: collapse;
+        margin-top: 0.5rem;
+      }
+
+      th,
+      td {
+        border: 1px solid #8888;
+        padding: 0.25rem 0.6rem;
+        text-align: left;
+      }
+
+      #setup-error {
+        color: #b42318;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Pagecraft SQL lab</h1>
+        <p>
+          Language: SQL. Queries execute in a local Web Worker using the bundled
+          Pagecraft engine. The example makes no external requests.
+        </p>
+        <p>
+          Both editors share the course session <code>lab</code>, seeded with
+          Ada. Editor drafts use browser storage when available. Database
+          changes are temporary and are not saved with drafts.
+        </p>
+      </header>
+
+      <section class="query-block" id="query-one" aria-labelledby="query-one-heading">
+        <h2 id="query-one-heading">Query one</h2>
+        <p>Run a query and inspect the rows and heap page count below.</p>
+        <div id="query-one-workbench"></div>
+        <div id="query-one-result"></div>
+      </section>
+
+      <section class="query-block" id="query-two" aria-labelledby="query-two-heading">
+        <h2 id="query-two-heading">Query two</h2>
+        <p>Insert row 8 in query one, then select it here to see shared state.</p>
+        <div id="query-two-workbench"></div>
+        <div id="query-two-result"></div>
+      </section>
+
+      <p id="setup-error" role="alert" hidden></p>
+    </main>
+    <script src="pagecraft-example.js"></script>
+  </body>
+</html>

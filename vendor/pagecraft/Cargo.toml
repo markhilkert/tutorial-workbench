@@ -1,0 +1,16 @@
+[package]
+name = "pagecraft"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.82"
+description = "A small, inspectable database for learning PostgreSQL internals"
+license = "MIT"
+
+[lib]
+crate-type = ["rlib", "cdylib"]
+
+[profile.release]
+opt-level = "s"
+lto = true
+panic = "abort"
+

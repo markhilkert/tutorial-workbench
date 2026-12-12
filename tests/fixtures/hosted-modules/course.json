@@ -1,0 +1,60 @@
+{
+  "formatVersion": 1,
+  "id": "hosted-modules",
+  "revision": 1,
+  "title": "Hosted modules",
+  "chapters": [
+    {
+      "id": "basics",
+      "title": "Basics",
+      "blocks": [
+        { "id": "intro", "kind": "prose", "file": "intro.md" },
+        {
+          "id": "sql-example",
+          "title": "Select a row",
+          "kind": "example",
+          "language": "sql",
+          "runtime": "pagecraft-sql",
+          "source": "example.sql",
+          "runtimeOptions": {
+            "sessionId": "example",
+            "lifetime": "block",
+            "seed": [{ "id": 7, "name": "Ada" }]
+          }
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "blocks": [
+        {
+          "id": "lab-one",
+          "title": "Insert and query users",
+          "kind": "lab",
+          "language": "sql",
+          "runtime": "pagecraft-sql",
+          "source": "lab-one.sql",
+          "runtimeOptions": {
+            "sessionId": "lab",
+            "lifetime": "course",
+            "seed": [{ "id": 7, "name": "Ada" }]
+          }
+        },
+        {
+          "id": "lab-two",
+          "title": "Continue the SQL lab",
+          "kind": "lab",
+          "language": "sql",
+          "runtime": "pagecraft-sql",
+          "source": "lab-two.sql",
+          "runtimeOptions": {
+            "sessionId": "lab",
+            "lifetime": "course",
+            "seed": [{ "id": 7, "name": "Ada" }]
+          }
+        }
+      ]
+    }
+  ]
+}

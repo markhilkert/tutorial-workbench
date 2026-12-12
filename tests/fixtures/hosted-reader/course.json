@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "sample-reader",
+  "revision": 1,
+  "title": "Sample course",
+  "chapters": [
+    {
+      "id": "basics",
+      "title": "Basics",
+      "blocks": [{ "id": "intro", "kind": "prose", "file": "intro.md" }]
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "blocks": [{ "id": "next", "kind": "prose", "file": "next.md" }]
+    }
+  ]
+}
